@@ -11,7 +11,7 @@ __pycache__/
 *.py[cod]
 *.pyo
 .DS_Store
-FULL.md
+draft/
 dist/
 build/
 docs/

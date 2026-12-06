@@ -2,6 +2,17 @@
 
 # Loka Light
 
+> [!IMPORTANT]
+> **Archived Historical Prototype (`v1.4.1`, March 2026).**
+> This repository is archived as a read-only snapshot to preserve reproducibility and citation links for DOI [`10.5281/zenodo.17734819`](https://doi.org/10.5281/zenodo.17734819).
+>
+> Code in `loka_light` reflects an early exploratory prototype prior to the formal multipolar algebraic kernel:
+> - `SigmaGuard` (`O2`) implements only linear orthogonal projection `P⊥` (`add`-compensation) without nonlinear `mult`-law coupling;
+> - `core/` predates dual-intensity law tables, closed superposition law specifications, blind waveform receiver contracts, and transient circuit verification;
+> - device and pseudo-quantum demos rely on simplified metadata-carrying phantoms and standard complex-vector reference models.
+>
+> Active development of the verified multipolar kernel continues separately and is no longer maintained in this repository.
+
 ## Conceptual intro
 
 - Multipolarity: signals are distributions over **N poles** instead of binary (+/−); `LokaCn` and `MultipolarValue` keep the algebra and Σ‑balance.
